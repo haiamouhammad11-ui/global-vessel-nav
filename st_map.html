@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7e1768f2fb00e920269bc6636ff76a1a {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7e1768f2fb00e920269bc6636ff76a1a" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7e1768f2fb00e920269bc6636ff76a1a = L.map(
+                "map_7e1768f2fb00e920269bc6636ff76a1a",
+                {
+                    center: [31.2, 29.91],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6568c4cc1e950decb28bf9478c8bdcb3 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6568c4cc1e950decb28bf9478c8bdcb3.addTo(map_7e1768f2fb00e920269bc6636ff76a1a);
+        
+    
+            var marker_5a37083c1773d48858edf847005060c9 = L.marker(
+                [31.2, 29.91],
+                {
+}
+            ).addTo(map_7e1768f2fb00e920269bc6636ff76a1a);
+        
+    
+            var icon_bee2bbbfcd8d5f16e0d73cdf99c754ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "anchor",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe86221a001442820a79cdfc298df1bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41898a0be2a8194d6e64e573601bd3eb = $(`<div id="html_41898a0be2a8194d6e64e573601bd3eb" style="width: 100.0%; height: 100.0%;"><b>Origin Port:</b><br>Alexandria, Egypt (الإسكندرية) [31.20°, 29.91°]</div>`)[0];
+                popup_fe86221a001442820a79cdfc298df1bb.setContent(html_41898a0be2a8194d6e64e573601bd3eb);
+            
+        
+
+        marker_5a37083c1773d48858edf847005060c9.bindPopup(popup_fe86221a001442820a79cdfc298df1bb)
+        ;
+
+        
+    
+    
+                marker_5a37083c1773d48858edf847005060c9.setIcon(icon_bee2bbbfcd8d5f16e0d73cdf99c754ae);
+            
+    
+            var marker_93df12a14571ade4a5bb1e17d2112f01 = L.marker(
+                [31.2, 29.91],
+                {
+}
+            ).addTo(map_7e1768f2fb00e920269bc6636ff76a1a);
+        
+    
+            var icon_5c8f13c0168fb3070e3504064391066c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "ship",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7278252cbd7d94d4e59d1741881981b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07437da707916623a361fce9be02566f = $(`<div id="html_07437da707916623a361fce9be02566f" style="width: 100.0%; height: 100.0%;"><b>Live Vessel Position:</b><br>Lat: 31.2000, Lon: 29.9100</div>`)[0];
+                popup_7278252cbd7d94d4e59d1741881981b5.setContent(html_07437da707916623a361fce9be02566f);
+            
+        
+
+        marker_93df12a14571ade4a5bb1e17d2112f01.bindPopup(popup_7278252cbd7d94d4e59d1741881981b5)
+        ;
+
+        
+    
+    
+                marker_93df12a14571ade4a5bb1e17d2112f01.setIcon(icon_5c8f13c0168fb3070e3504064391066c);
+            
+    
+            var marker_c43b9f141655a8552227b835858d37bd = L.marker(
+                [40.66, -74.13],
+                {
+}
+            ).addTo(map_7e1768f2fb00e920269bc6636ff76a1a);
+        
+    
+            var icon_4fe142daf6300446e3697aabe478e563 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flag",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ffff777d515853298df95e5e6c30ee87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5877376f84e160125e607601d86d31a4 = $(`<div id="html_5877376f84e160125e607601d86d31a4" style="width: 100.0%; height: 100.0%;"><b>Destination Port:</b><br>New York, USA (نيويورك) [40.66°, -74.13°]</div>`)[0];
+                popup_ffff777d515853298df95e5e6c30ee87.setContent(html_5877376f84e160125e607601d86d31a4);
+            
+        
+
+        marker_c43b9f141655a8552227b835858d37bd.bindPopup(popup_ffff777d515853298df95e5e6c30ee87)
+        ;
+
+        
+    
+    
+                marker_c43b9f141655a8552227b835858d37bd.setIcon(icon_4fe142daf6300446e3697aabe478e563);
+            
+    
+            var poly_line_e45c262a699ca448cc65838ce630b4dc = L.polyline(
+                [[31.2025, 29.7545], [32.2, 25.75], [32.577138, 24.464304], [32.764727, 23.824796], [33.3, 22.0], [34.231443, 19.481653], [34.897899, 17.679754], [36.0, 14.7], [36.667344, 13.053885], [37.02501, 12.171642], [37.075704, 12.046597], [37.197431, 11.746338], [37.438492, 11.151721], [37.5, 11.0], [37.482087, 10.373031], [37.4, 7.5], [37.2, 3.1], [36.666667, -0.366667], [36.473171, -1.62439], [36.377724, -2.244793], [36.324512, -2.590675], [36.220888, -3.264225], [36.156455, -3.683043], [36.0, -4.7], [35.97289, -5.269383], [35.968819, -5.354867], [35.95, -5.75], [36.31906, -7.26966], [36.549727, -8.219465], [36.8, -9.25], [36.83741, -9.36445], [37.324914, -10.855872], [37.417342, -11.138637], [37.717697, -12.057515], [38.272734, -13.755544], [38.5182, -14.5065], [40.0, -20.0], [41.125083, -25.565029], [41.1999, -25.9351], [41.584862, -28.584901], [41.790603, -30.001074], [42.072366, -31.940532], [42.0901, -32.0626], [42.340269, -34.863425], [42.592324, -37.685353], [42.6501, -38.3322], [42.706999, -40.001623], [42.796183, -42.618304], [42.8665, -44.6814], [42.807466, -47.493255], [42.754804, -50.001652], [42.733, -51.0402], [42.618612, -52.53975], [42.613022, -52.613022], [42.2526, -57.3379], [41.53046, -62.794754], [41.4359, -63.5093], [41.222837, -64.632986], [40.435954, -68.782982], [40.430133, -68.813685], [40.412386, -68.907278], [40.3, -69.5], [40.419295, -71.289425], [40.437172, -71.557579], [40.453237, -71.798554], [40.535177, -73.027658], [40.5253, -74.0106], [40.6285, -74.0561], [40.652383, -74.072399], [40.646522, -74.111538]],
+                {"bubblingMouseEvents": true, "color": "#2ecc71", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2ecc71", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_7e1768f2fb00e920269bc6636ff76a1a);
+        
+    
+            poly_line_e45c262a699ca448cc65838ce630b4dc.bindTooltip(
+                `<div>
+                     Remaining Sea Route to Destination
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
